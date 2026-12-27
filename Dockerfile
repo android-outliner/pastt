@@ -6,6 +6,11 @@ RUN echo "error_reporting = E_ALL & ~E_NOTICE & ~E_DEPRECATED & ~E_STRICT" > /us
 
 COPY . /var/www/html/
 
+# Set up settings.php from the example file if it doesn't exist
+RUN if [ ! -f /var/www/html/includes/settings.php ]; then \
+      cp /var/www/html/includes/settings.example.php /var/www/html/includes/settings.php; \
+    fi
+
 RUN mkdir -p /var/www/html/res && \
     chown -R www-data:www-data /var/www/html/res && \
     chmod -R 775 /var/www/html/res
