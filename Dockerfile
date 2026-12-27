@@ -1,4 +1,5 @@
-FROM php:8.2-apache
+#FROM php:8.2-apache
+FROM php:7.4-apache
 
 # Copy application files to Apache web root
 COPY . /var/www/html/
