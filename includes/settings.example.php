@@ -10,9 +10,9 @@
 
 	// Adjust these settings to your liking
 	$appname = 'PASTT: PHP Android String Translation Tool';
-	$sendmail = '';
+	$sendmail = 'xx@mailinator.com';
 	$frommail = '';
-	$askforemail = TRUE;
+	$askforemail = FALSE;
 	$requireemail = FALSE;
 	$indentation = '    '; // four spaces
 
